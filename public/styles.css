@@ -1,11 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --background: #f4f2ec;
+  --background: #aca9a2;
   --surface: #ffffff;
   --text: #181c26;
-  --muted: #6c7280;
-  --line: #e4e1da;
+  --muted: #22293a;
+  --line: #080807;
   --accent: #46e546;
   --accent-soft: #eef2ff;
   --danger: #dc2626;

@@ -1,0 +1,28 @@
+{
+  "name": "todo-list-dom",
+  "version": "1.0.0",
+  "description": "Aplicacion web de Tareas y Contactos con DOM, Node.js y Express",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yosmanfaridd/todo-list-dom.git"
+  },
+  "keywords": [],
+  "author": "Yosman Farid Murillo Arboleda",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/yosmanfaridd/todo-list-dom/issues"
+  },
+  "homepage": "https://github.com/yosmanfaridd/todo-list-dom#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
