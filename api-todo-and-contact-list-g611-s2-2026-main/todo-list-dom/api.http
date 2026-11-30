@@ -1,0 +1,114 @@
+@baseUrl = http://localhost:3000
+
+### ==========================================
+### TAREAS (/tareas) - PRUEBAS DE EXITO
+### ==========================================
+
+### Obtener todas las tareas
+GET {{baseUrl}}/tareas
+
+### Crear una nueva tarea valida
+POST {{baseUrl}}/tareas
+Content-Type: application/json
+
+{
+  "titulo": "Subir taller a GitHub",
+  "fecha": "2026-11-29"
+}
+
+### Actualizar una tarea existente (completar o cambiar titulo)
+PUT {{baseUrl}}/tareas/1
+Content-Type: application/json
+
+{
+  "titulo": "Aprender Express y rutas",
+  "completada": true
+}
+
+### Eliminar una tarea existente
+DELETE {{baseUrl}}/tareas/2
+
+### ==========================================
+### TAREAS (/tareas) - PRUEBAS DE ERROR
+### ==========================================
+
+### Error 400: crear tarea sin titulo
+POST {{baseUrl}}/tareas
+Content-Type: application/json
+
+{
+  "fecha": "2026-11-29"
+}
+
+### Error 400: actualizar tarea con ID no numerico
+PUT {{baseUrl}}/tareas/abc
+Content-Type: application/json
+
+{
+  "titulo": "Prueba ID invalido"
+}
+
+### Error 404: actualizar tarea con ID inexistente
+PUT {{baseUrl}}/tareas/999999
+Content-Type: application/json
+
+{
+  "titulo": "No existe"
+}
+
+### Error 404: eliminar tarea con ID inexistente
+DELETE {{baseUrl}}/tareas/999999
+
+### ==========================================
+### CONTACTOS (/contactos) - PRUEBAS DE EXITO
+### ==========================================
+
+### Obtener todos los contactos
+GET {{baseUrl}}/contactos
+
+### Crear un nuevo contacto valido
+POST {{baseUrl}}/contactos
+Content-Type: application/json
+
+{
+  "nombre": "Luisa Sofia Ordonez",
+  "telefono": "3105551234",
+  "correo": "ceballosluisa241@gmail.com"
+}
+
+### Actualizar un contacto existente
+PUT {{baseUrl}}/contactos/1
+Content-Type: application/json
+
+{
+  "nombre": "Felipe Arias",
+  "telefono": "3001234567",
+  "correo": "felipe@correo.com"
+}
+
+### Eliminar un contacto existente
+DELETE {{baseUrl}}/contactos/1
+
+### ==========================================
+### CONTACTOS (/contactos) - PRUEBAS DE ERROR
+### ==========================================
+
+### Error 400: crear contacto sin nombre
+POST {{baseUrl}}/contactos
+Content-Type: application/json
+
+{
+  "telefono": "3000000000",
+  "correo": "sin-nombre@correo.com"
+}
+
+### Error 400: eliminar contacto con ID no numerico
+DELETE {{baseUrl}}/contactos/xyz
+
+### Error 404: actualizar contacto con ID inexistente
+PUT {{baseUrl}}/contactos/999999
+Content-Type: application/json
+
+{
+  "nombre": "No existe"
+}
